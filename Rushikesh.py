@@ -3,7 +3,7 @@ orders = []
 
 print("----- COLLEGE CANTEEN -----")
 
-print("Pizza")
+print("Burger")
 print("Sandwich")
 print("Coffee")
 print("Dosa")
